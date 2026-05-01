@@ -1,7 +1,5 @@
 <?php
-
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::livewire('/', 'pages::public.announcement')->name('announcement');
+Route::livewire('/dashboard','pages::admin.dashboard')->name('admin.dashboard');
